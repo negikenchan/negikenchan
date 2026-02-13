@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Kentaro 👋
 
-<!--
-**negikenchan/negikenchan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Physics teacher & acoustic maker based in Japan.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 Research Interests
+
+- Birdsong analysis
+- Acoustic localization
+- Microphone arrays
+- Field recording systems
+- DIY scientific instruments
+
+---
+
+## 🔊 Current Project
+
+### Sound Umbrella
+
+DIY acoustic localization device for outdoor birdsong recording and visualization.
+
+- Multi-microphone array
+- Raspberry Pi multi-channel recording
+- TDOA-based direction estimation
+- Spectrogram & MIDI analysis
+
+---
+
+## 🛠 Tech Stack
+
+- Raspberry Pi
+- ESP32
+- Python
+- NumPy / SciPy
+- Matplotlib
+- Streamlit
+
+---
+
+## 🎓 Educational Vision
+
+Bridging field research and STEM education through hands-on acoustic instrumentation.
+
+---
+
+## 🌏 Links
+
+- GitHub Projects: Sound Umbrella
